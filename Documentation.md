@@ -1,1 +1,1 @@
-Voici différents sites qui nous nous sont d'une grande aide:
+Voici différents sites qui nous sont d'une grande aide:
