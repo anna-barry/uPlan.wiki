@@ -1,1 +1,7 @@
 Voici différents sites qui nous sont d'une grande aide:
+
+Pour visualiser la base de donnée, différentes applications sont dites téléchargeable:
+* https://github.com/falahati/LiteDBViewer/releases
+* https://github.com/mbdavid/LiteDB/releases
+* https://www.softpedia.com/get/Internet/Servers/Database-Utils/LiteDB-Viewer.shtml
+-> c'est le .exe qu'il faut appuyer pour démarrer l'application
