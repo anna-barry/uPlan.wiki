@@ -5,3 +5,6 @@ Pour visualiser la base de donnée, différentes applications sont dites téléc
 * https://github.com/mbdavid/LiteDB/releases
 * https://www.softpedia.com/get/Internet/Servers/Database-Utils/LiteDB-Viewer.shtml
 -> c'est le .exe qu'il faut appuyer pour démarrer l'application
+
+Musique:
+* https://devblogs.microsoft.com/xamarin/adding-sound-xamarin-forms-app/
