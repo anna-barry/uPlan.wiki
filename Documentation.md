@@ -8,3 +8,6 @@ Pour visualiser la base de donnée, différentes applications sont dites téléc
 
 Musique:
 * https://devblogs.microsoft.com/xamarin/adding-sound-xamarin-forms-app/
+
+For Food:
+*  CheckBox: https://docs.microsoft.com/en-us/xamarin/xamarin-forms/user-interface/checkbox
