@@ -12,3 +12,11 @@ Musique:
 For Food:
 *  CheckBox: https://docs.microsoft.com/en-us/xamarin/xamarin-forms/user-interface/checkbox
 *  InfoSurAPI: https://xamarinhelp.com/connecting-remote-database-xamarin-forms/
+
+Hébergement:
+*  https://www.youtube.com/watch?v=qSwDBDhucPM
+
+General use:
+*  Email: https://docs.microsoft.com/en-us/xamarin/essentials/email?tabs=android
+*  Battery Use: https://docs.microsoft.com/en-us/xamarin/essentials/battery?context=xamarin%2Fandroid&tabs=android
+* Share (for shopping list): https://docs.microsoft.com/en-us/xamarin/essentials/share?context=xamarin%2Fandroid&tabs=android
