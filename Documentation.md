@@ -20,3 +20,6 @@ General use:
 *  Email: https://docs.microsoft.com/en-us/xamarin/essentials/email?tabs=android
 *  Battery Use: https://docs.microsoft.com/en-us/xamarin/essentials/battery?context=xamarin%2Fandroid&tabs=android
 * Share (for shopping list): https://docs.microsoft.com/en-us/xamarin/essentials/share?context=xamarin%2Fandroid&tabs=android
+
+Cours général:
+* https://www.supinfo.com/en/courses/3WIN/chapitres/11-xamarin-development
