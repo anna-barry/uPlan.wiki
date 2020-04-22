@@ -13,8 +13,11 @@ Musique:
 
 For Food:
 *  CheckBox: https://docs.microsoft.com/en-us/xamarin/xamarin-forms/user-interface/checkbox
+
+API open food fact
 *  InfoSurAPI: https://xamarinhelp.com/connecting-remote-database-xamarin-forms/
 *  Wiki de OpenFoodFacts: https://en.wiki.openfoodfacts.org/API
+*  https://en.wiki.openfoodfacts.org/API/Read/Product
 
 Hébergement:
 *  https://www.youtube.com/watch?v=qSwDBDhucPM
