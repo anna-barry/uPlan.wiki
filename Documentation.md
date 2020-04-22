@@ -29,3 +29,4 @@ General use:
 
 Cours général:
 * https://www.supinfo.com/en/courses/3WIN/chapitres/11-xamarin-development
+* https://docs.microsoft.com/fr-fr/dotnet/framework/wpf/getting-started/walkthrough-my-first-wpf-desktop-application
