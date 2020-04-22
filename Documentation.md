@@ -17,7 +17,7 @@ For Food:
 API open food fact
 *  InfoSurAPI: https://xamarinhelp.com/connecting-remote-database-xamarin-forms/
 *  Wiki de OpenFoodFacts: https://en.wiki.openfoodfacts.org/API
-*  https://en.wiki.openfoodfacts.org/API/Read/Product
+*  ici c'est comment lire https://en.wiki.openfoodfacts.org/API/Read/Product
 
 Hébergement:
 *  https://www.youtube.com/watch?v=qSwDBDhucPM
