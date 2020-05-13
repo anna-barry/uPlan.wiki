@@ -19,8 +19,8 @@ API open food fact
 *  Wiki de OpenFoodFacts: https://en.wiki.openfoodfacts.org/API
 *  ici c'est comment lire https://en.wiki.openfoodfacts.org/API/Read/Product
 
-BASE de données eventuelle pour recette
-* https://www.directaccessrecipes.com/fr/index.jsp?groupId=1
+API eventuelle pour recette (elle a l'air vriament bien)
+* https://spoonacular.com/food-api/apps
 
 Hébergement:
 *  https://www.youtube.com/watch?v=qSwDBDhucPM
